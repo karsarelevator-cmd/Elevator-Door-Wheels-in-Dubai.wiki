@@ -6,6 +6,7 @@ Over time, [elevator](https://karsarelevators.com/elevator/) door wheels may exp
 * Visible wheel damage or excessive wear.
 * Door misalignment.
 * Repeated opening and closing problems.
+
 These issues should be inspected by a qualified elevator technician to determine whether maintenance, adjustment, or replacement is required.
 ## Importance of Regular Maintenance
 Regular elevator door wheel maintenance helps identify potential problems before they cause repeated interruptions. Professional inspections may include checking wheel condition, track cleanliness, mounting points, and door alignment according to the equipment manufacturer's recommendations.
